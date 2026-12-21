@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eduardo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <svg class="lanterna" viewBox="0 0 64 32" aria-hidden="true">
+    <rect x="2" y="5" width="4" height="22" rx="2" fill="#ffe9a8"/>
+    <path d="M4 6 18 11V21L4 26Z" fill="#cfcfcf"/>
+    <rect x="18" y="11" width="36" height="10" rx="3" fill="#5a5a5a"/>
+    <rect x="30" y="8" width="6" height="3" rx="1" fill="#f5c542"/>
+    <rect x="54" y="12" width="6" height="8" rx="3" fill="#333"/>
+  </svg>
+
+  <section id="intro">
+    <h2>Eduardo Campos</h2>
+    <p>Faltou luz no meu quarto. Você trouxe a lanterna?</p>
+    <p>Aviso: o dono do quarto tem medo do escuro, mas a gente supera junto.</p>
+    <p class="instrucao">🖱️ Computador: mova o mouse para iluminar.<br>📱 Celular: arraste para explorar e toque nos objetos.</p>
+    <button id="entrar">Entrar (por sua conta e risco)</button>
+  </section>
+
+  <main id="mundo" class="escondido">
+    <div class="palco">
+      <canvas id="quarto" width="192" height="108"></canvas>
+    </div>
+    <div class="noite"></div>
+    <div class="brilho"></div>
+
+    <p class="dica">Calma, eu também estou assustado.</p>
+    <p class="ocioso">Está muito quieto aqui... mexe aí, por favor.</p>
+    <p class="ufa">Ufa, melhor assim.</p>
+
+    <button id="luz">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <rect x="6" y="2" width="12" height="20" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/>
+        <rect class="alavanca" x="9" y="5" width="6" height="7" rx="1.5" fill="currentColor"/>
+      </svg>
+      <span class="rotulo">acender a luz</span>
+    </button>
+
+    <aside id="cartao" hidden>
+      <div class="caixa">
+        <button class="fechar" aria-label="Fechar">×</button>
+        <h2></h2>
+        <div class="corpo"></div>
+      </div>
+    </aside>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
